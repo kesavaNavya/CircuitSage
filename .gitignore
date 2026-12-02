@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Textbooks & large PDFs (MUST NOT be committed)
+*.pdf
+data/textbooks/*.pdf
+
+# Generated indexes & caches (rebuildable locally)
+indexes/*.faiss
+indexes/*.pkl
+indexes/*.npy
+indexes/*.json
+data/chunks.jsonl
+data/eval_results.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tmp
